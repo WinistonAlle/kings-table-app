@@ -1,0 +1,6 @@
+# Source graph only: generated app exports, QA artifacts and credentials are not code inputs.
+apps/site/public/app/
+output/
+**/.env*
+**/*.pem
+**/*.key

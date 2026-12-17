@@ -1,8 +1,33 @@
 # Checklist do produto
 
-Atualizado em 01/10/2026. Escopo integral: docs/PROJETO-app.md, docs/PROJETO-site.md,
+Atualizado em 17/12/2026. Escopo integral: docs/PROJETO-app.md, docs/PROJETO-site.md,
 docs/AUTENTICACAO.md, docs/PROXIMA-ETAPA.md e catalogo FEATURES da landing.
 Web primeiro; mobile depois. Historico antigo nao substitui evidencia atual.
+
+### Retomada E Preparacao Da Nuvem Em 17/12/2026 - Em Andamento
+
+- LEIA-PRIMEIRO.md prevalece sobre os procedimentos locais antigos: nao
+  reiniciar Colima/Docker. Projeto existente hjxjxhnpcukwimiksbbz confirmado
+  INACTIVE pelo MCP; list_migrations expirou, sem conclusao sobre o schema.
+- Usuario autorizou reativacao sem gastos. restore_project retornou sucesso;
+  consultas seguintes ainda COMING_UP. Nenhuma migration aplicada nem
+  variavel de ambiente/flag/Vercel alterada nesta etapa.
+- Novo preflight offline inventaria 67 migrations canonicas com SHA-256 e
+  compara um snapshot explicito do historico. Nao conecta, aplica SQL ou le
+  segredos. Historico ausente/pausado nao equivale a banco vazio; lacunas e
+  versoes desconhecidas bloqueiam a sequencia. Schema nao e comparado por
+  esse comando. Procedimento e gates em docs/MIGRACAO-NUVEM.md.
+- Seis testes de preflight e quatro de observacao de processos SQL passaram
+  no Node (10/10). CLI real sem historico terminou 2, pending null; flags de
+  escrita recusadas. Tipos e suite integral do app passaram nesta retomada;
+  nao representam validacao de Auth/HTTP remoto ou rollout na nuvem.
+- Grafo atualizado por AST sem API/LLM: 3505 nos, 10942 arestas, 193
+  comunidades. .graphifyignore exclui exports/QA/.env/chaves; fontes geradas
+  e .env ausentes do grafo conferidos. Backup gerado pelo proprio Graphify;
+  nenhum export ou dado do usuario apagado. 114 SQLs seguem sem parser.
+- D02/D03/D08/D11 seguem em andamento/pendentes conforme suas linhas: faltam
+  banco ativo, historico/schema reais, backup/ensaio e rollout autorizado,
+  alem dos cenarios de sincronizacao ainda abertos. LEIA-PRIMEIRO mantido.
 
 ## Estados
 

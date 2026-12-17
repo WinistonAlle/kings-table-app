@@ -3,6 +3,8 @@
   "version": "0.0.0",
   "private": true,
   "scripts": {
+    "migration:preflight": "node scripts/migration-preflight.mjs",
+    "test:migration-preflight": "node --test scripts/migration-preflight.test.mjs",
     "test:local": "node scripts/test-local.mjs"
   }
 }
