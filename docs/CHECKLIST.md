@@ -4,6 +4,33 @@ Atualizado em 17/12/2026. Escopo integral: docs/PROJETO-app.md, docs/PROJETO-sit
 docs/AUTENTICACAO.md, docs/PROXIMA-ETAPA.md e catalogo FEATURES da landing.
 Web primeiro; mobile depois. Historico antigo nao substitui evidencia atual.
 
+### Auditoria Remota Em 17/12/2026 - Em Andamento
+
+- Mesmo projeto reativado ate ACTIVE_HEALTHY, organizacao winiston dev,
+  plano free. Historico remoto real tem quatro versoes, prefixo compativel
+  com as 67 canonicas; 63 pendentes. Sem db push, reparo de historico ou DDL.
+- Inicial de 53 statements reconstruida byte a byte (MD5 c1d4a55b62ab72fe77b1a01c3f0e4d81),
+  segunda migration identica; dois CHECKs seguintes conferidos diretamente,
+  so comentarios/espacos diferentes. Schema remoto lido: 11 tabelas/RLS,
+  93 colunas, 41 constraints, 24 policies, duas funcoes; 13 contagens exatas
+  zeradas, incluindo usuarios Auth e objetos Storage. Advisor security sem
+  lints; isso nao comprova ausencia de riscos nem isolamento A/B real.
+- Evidencias privadas em output/cloud-preflight-2026-12-17-hYWu3f/, modo
+  0600: audit, history e comparison. Sem dados pessoais/chaves. Nao e backup
+  pg_dump/restauracao comprovada. Extensoes, grants, trigger e publicacao
+  conferidos; pg_jsonschema e pg_cron disponiveis mas nao instalados.
+- Usuario autorizou migrar depois de conferencia/ensaio com rollback, sem
+  gastos, apagar dados ou publicar site. Ensaio preparado com 63 migrations
+  e suites de presets/cash/reentrada em savepoints, rollback externo e
+  guards. Ainda NAO executado; nao comprova migrations ou testes no remoto.
+- CLI padrao usa outra conta: consulta readonly explicita ao alvo recebeu
+  403. Perfil isolado packages/db/cli-profile.json passou no parser e pediu
+  token proprio, sem herdar outro login. Fluxo de login aguarda codigo
+  temporario. MCP segue acessivel. Nao contornar permissao, renumerar
+  migrations ou mudar conta padrao dos outros projetos.
+- D02/D03/D08/D11 permanecem abertos. Sem alteracao de schema, ambiente,
+  flags, URLs ou publicacao. Detalhes atualizados em MIGRACAO-NUVEM.md.
+
 ### Retomada E Preparacao Da Nuvem Em 17/12/2026 - Em Andamento
 
 - LEIA-PRIMEIRO.md prevalece sobre os procedimentos locais antigos: nao
